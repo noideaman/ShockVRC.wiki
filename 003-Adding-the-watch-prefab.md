@@ -1,9 +1,13 @@
 It can be useful to see what actual values you are setting for pishock as 0% and 100% does not really tell you how long you have actually set for pi shock
 
 in Assets/piand/Prefabs there are 2 folders a Lite which just holds 3 quads with a simple sprite counter shader to translate values like
+
 0 1 and 2 to shock, vibrate, and beep
+
 0% to 100% to show as 0 seconds to 15 seconds
+
 and the simplest of all 0% to 100% to show as 0% to 100% intensity
+
 # Adding a watch
 Drag and drop your prefab of choice to the bottom of your avatar
 
