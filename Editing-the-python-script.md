@@ -14,6 +14,7 @@ Name can be set to anything
 
 When setup correctly your logs will look like this. The name will take the place of what is sending the command
 The username will be shown as the person calling the command over api.
+
 ![image](https://user-images.githubusercontent.com/39884745/174221732-b5ccf929-248d-4d0e-a13a-0fc430c65b67.png)
 
 Pets and Targets take an array of share codes, python arrays are stored in a list of ["first value", "second value"]
