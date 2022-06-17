@@ -1,4 +1,4 @@
-### NOTE: in my testing animating a contact point to disable does not work by disabling the script. But it does work by disabling the game object it is attached to. The toggle in the guide will be using that info to create touch point toggles
+**NOTE: in my testing animating a contact point to disable does not work by disabling the script. But it does work by disabling the game object it is attached to. The toggle in the guide will be using that info to create touch point toggles**
 
 Create an empty game object on your avatar. name it anything in this example i will be doing touchpoint0
 
